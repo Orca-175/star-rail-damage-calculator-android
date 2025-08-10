@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Star Rail Damage Calculator</string>
+    <string name="characterLevel">Character Level</string>
+    <string name="characterAtk">Total ATK</string>
+    <string name="characterMultiplier">Ability Multiplier</string>
+    <string name="characterCritRate">Crit Rate</string>
+    <string name="characterCritDmg">Crit DMG</string>
+    <string name="characterDmgBoost">DMG Boost</string>
+    <string name="characterDefIgnore">DEF Ignore</string>
+    <string name="characterResPen">RES PEN</string>
+    <string name="characterTrueDmgMultiplier">True Damage Multiplier</string>
+
+    <string name="enemyLevel">Enemy Level</string>
+    <string name="enemyCount">Count</string>
+    <string name="enemyDefReduction">DEF Reduction</string>
+    <string name="enemyRes">RES</string>
+    <string name="enemyDmgTaken">DMG Taken</string>
+    <string name="enemyBroken">Is Broken: </string>
+</resources>
